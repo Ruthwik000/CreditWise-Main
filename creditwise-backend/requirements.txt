@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+pandas
+numpy
+xgboost
+yfinance
+requests
+vadersentiment
+shap
+pydantic
+python-dotenv
